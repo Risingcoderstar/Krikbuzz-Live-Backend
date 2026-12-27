@@ -3,6 +3,7 @@ services:
     name: krikbuzz-live-backend
     runtime: node
     plan: free
+    rootDir: Backend
     buildCommand: npm install && npx prisma generate
     startCommand: npm start
     healthCheckPath: /api/health
